@@ -1,0 +1,511 @@
+html {
+  scroll-padding-top: 6rem;
+}
+
+body.website-page {
+  overflow-x: clip;
+}
+
+body.website-page,
+body.website-page > :is(main, section),
+body.website-page .contact-page > section {
+  background: #fff !important;
+}
+
+body.website-page > .reference-banner {
+  background: url("picture/DaunCincauTempat.png") center / cover no-repeat !important;
+}
+
+body.website-page > header.site-header {
+  position: sticky !important;
+  inset: 0 0 auto;
+  z-index: 100 !important;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  transform: none;
+  border: 0;
+  border-bottom: 1px solid #e0eae0;
+  background: #fff !important;
+  box-shadow: none;
+  transition: transform .25s ease;
+}
+
+body.website-page > header.site-header.site-header-hidden {
+  transform: translateY(-101%);
+}
+
+.site-header .site-nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1320px;
+  min-height: 76px;
+  margin: 0 auto;
+  padding: .6rem clamp(1rem, 3vw, 2.5rem);
+}
+
+.site-brand {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.site-brand img {
+  display: block;
+  width: clamp(90px, 11vw, 126px);
+  height: 52px;
+  object-fit: contain;
+}
+
+.site-header .site-menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(.7rem, 1.5vw, 1.6rem);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-header .site-menu a {
+  display: block;
+  padding: .55rem 0;
+  font: 500 .86rem/1.4 Poppins, sans-serif;
+  color: #314436;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.site-header .site-menu a:is(:hover, [aria-current="page"]) {
+  color: #26633e;
+  box-shadow: inset 0 -2px #50865e;
+}
+
+.site-header :is(.site-cart, .site-menu-toggle) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 42px;
+  margin: 0;
+  padding: .45rem .8rem;
+  border: 1px solid #d9e6d9;
+  border-radius: .65rem;
+  background: #eaf2e8;
+  color: #234b32;
+  font: 600 .86rem Poppins, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.site-header .site-menu-toggle {
+  display: none;
+}
+
+body.website-page > footer.shared-footer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.75rem;
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  --footer-inset: max(1rem, (100vw - 1160px) / 2);
+  padding: 2.75rem var(--footer-inset) 0;
+  background: #fff !important;
+  color: #253e2d;
+  border: 0;
+}
+
+.shared-footer .shared-footer-brand,
+.shared-footer .shared-footer-column {
+  text-align: left;
+}
+
+body.website-page > .shared-footer :is(h3, p, a) {
+  color: #253e2d !important;
+}
+
+.shared-footer h3 {
+  font-size: 1rem;
+  margin: 0 0 .65rem;
+}
+
+.shared-footer p {
+  margin: 0 0 .5rem;
+  font-size: .875rem;
+  line-height: 1.65;
+}
+
+.shared-footer .shared-footer-column a {
+  display: block;
+  width: fit-content;
+  margin: 0 0 .4rem;
+  font-size: .875rem;
+}
+
+.shared-footer .shared-footer-column a:hover {
+  text-decoration: underline;
+}
+
+.shared-footer-bottom {
+  grid-column: 1 / -1;
+  border-top: 1px solid #cadacb;
+  padding-top: 1rem;
+}
+
+.shared-footer-bottom p {
+  margin: 0;
+  text-align: center;
+}
+
+body.website-page :is([id^="bagian-"], [id^="produk-"]) {
+  scroll-margin-top: .75rem;
+}
+
+@media (max-width: 1080px) {
+  .site-header .site-menu-toggle { display: inline-flex; width: 44px; padding-inline: 0; }
+  .site-header .site-actions { margin-left: auto; }
+  .site-header .site-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    max-height: 75vh;
+    overflow: auto;
+    background: #fff;
+    border-bottom: 1px solid #d9e6d9;
+    padding: .75rem 1.25rem;
+  }
+  .site-header .site-nav:has(.site-menu-toggle[aria-expanded="true"]) .site-menu { display: grid; gap: .1rem; }
+  body.website-page > footer.shared-footer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    --footer-inset: 1.25rem;
+  }
+}
+
+@media (max-width: 460px) {
+  body.website-page > footer.shared-footer { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.website-page > header.site-header { transition: none; }
+}
+
+.site-search {
+  position: relative;
+  z-index: 6;
+  width: min(100%, 34rem);
+  margin-top: 1.25rem;
+}
+
+.site-search label {
+  display: block;
+  margin-bottom: .45rem;
+  font-weight: 600;
+  color: #254b35;
+}
+
+.site-search-field {
+  display: flex;
+  gap: .45rem;
+  padding: .35rem;
+  border: 1px solid #ccdace;
+  border-radius: .8rem;
+  background: #fff;
+}
+
+.site-search-field input {
+  min-width: 0;
+  flex: 1;
+  padding: .55rem .65rem;
+  border: 0;
+  border-radius: .45rem;
+  font: inherit;
+  color: #253e2d;
+}
+
+.site-search-field button {
+  padding: .55rem .95rem;
+  border: 0;
+  border-radius: .55rem;
+  background: #315e40;
+  color: #fff;
+  font: 600 .9rem Poppins, sans-serif;
+  cursor: pointer;
+}
+
+.site-search-results {
+  position: relative;
+  max-height: min(19rem, 48vh);
+  overflow: auto;
+  margin-top: .45rem;
+  padding: .65rem;
+  border: 1px solid #dce8dd;
+  border-radius: .75rem;
+  background: #fff;
+  color: #253e2d;
+  box-shadow: 0 .45rem 1.25rem #254b3515;
+}
+
+.site-search .site-search-results p {
+  margin: 0;
+  padding: .25rem .5rem;
+  font-size: .85rem;
+  color: #435b48;
+}
+
+.site-search-results ul { list-style: none; margin: 0; padding: 0; }
+.site-search-results a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  padding: .55rem .5rem;
+  border-radius: .35rem;
+  color: #244930;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.site-search-results a:is(:hover, :focus-visible) { background: #eaf2e8; }
+.site-search-results small { color: #526559; text-align: right; }
+
+:root {
+  --site-green: #315e40;
+  --site-sage: #eaf2e8;
+  --site-ink: #253e2d;
+}
+
+.shared-footer-bottom {
+  border: 0;
+  margin-inline: calc(-1 * var(--footer-inset));
+  padding: .95rem 1rem;
+  background: var(--site-sage);
+}
+
+.site-actions {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 360px) {
+  .site-header .site-nav { gap: .35rem; padding-inline: .65rem; }
+  .site-header :is(.site-cart, .site-menu-toggle) { padding-inline: .5rem; }
+}
+
+#galeri button.gallery-dot:is(.active, :hover) {
+  background: var(--site-green);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #galleryTrack { transition: none; }
+}
+
+.website-page :is(button, input, select, textarea) {
+  font-family: "Poppins", sans-serif;
+}
+
+#galeri .gallery-container {
+  position: relative;
+}
+
+#galeri #galleryTrack {
+  transition: none;
+}
+
+#galeri .gallery-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #d9e6d9;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--site-green);
+  box-shadow: 0 2px 10px #253e2d24;
+  font-size: 22px;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+#galeri #galleryPrev { left: 10px; }
+#galeri #galleryNext { right: 10px; }
+
+#galeri .gallery-arrow:is(:hover, :focus-visible) {
+  background: var(--site-green);
+  color: white;
+  transform: translateY(-50%);
+}
+
+#galeri .gallery-dots { margin-top: 16px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-reveal {
+    animation: page-reveal-in 650ms ease-out;
+  }
+}
+
+@keyframes page-reveal-in {
+  from { opacity: 0; translate: 0 18px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+.site-menu-icon {
+  display: grid;
+  gap: 4px;
+  width: 18px;
+}
+
+.site-menu-icon span {
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+/* Carousel Beranda */
+#galeri #galleryTrack {
+  transition: none;
+}
+
+#galeri #galleryDots {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 16px auto 0;
+}
+
+#galeri #galleryDots button.gallery-dot {
+  flex: 0 0 9px;
+  width: 9px;
+  min-width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: #bacbbb;
+}
+
+#galeri #galleryDots button.gallery-dot.active {
+  flex-basis: 22px;
+  width: 22px;
+  background: #315e40;
+}
+
+/* Beranda di HP */
+@media (max-width: 600px) {
+  body.website-page > #bagian-good-leaf-good-life.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 32px 20px 24px;
+    text-align: center;
+  }
+
+  #bagian-good-leaf-good-life .hero-text {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #bagian-good-leaf-good-life .hero-text h1 {
+    margin: 0 0 12px;
+    font-size: clamp(32px, 8.5vw, 48px);
+    line-height: 1.1;
+  }
+
+  #bagian-good-leaf-good-life .hero-text > p {
+    width: 100%;
+    max-width: 36ch;
+    margin: 0 auto 18px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  #bagian-good-leaf-good-life .site-search {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  #bagian-good-leaf-good-life .site-search-field input {
+    min-width: 0;
+    font-size: 16px;
+  }
+
+  #bagian-good-leaf-good-life .hero-image {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    align-items: end;
+    justify-items: center;
+    gap: 6px;
+    width: min(100%, 380px);
+    height: auto;
+    margin: 0 auto;
+  }
+
+  #bagian-good-leaf-good-life .hero-image .product {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: 210px;
+    object-fit: contain;
+    animation: none;
+  }
+
+  #Edukasi.cincau-benefits {
+    padding: 24px 20px;
+  }
+
+  #Edukasi .benefits-container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  #Edukasi .benefits-image {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  #Edukasi .benefits-content h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+  }
+
+  #Edukasi .benefit-item p {
+    text-align: left;
+  }
+
+  #galeri.product-gallery {
+    padding: 16px 0 26px;
+  }
+
+  #galeri .gallery-container {
+    width: calc(100% - 40px);
+  }
+
+  #galeri .gallery-card {
+    flex: 0 0 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    max-height: 380px;
+    border-radius: 16px;
+  }
+
+  #galeri .gallery-arrow {
+    width: 38px;
+    height: 38px;
+  }
+}

@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+    <title>Produk - Daun Cincau ID</title>
+
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="produk.css">
+
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+
+    <link rel="stylesheet" href="../layout.css" />
+    <script src="../layout.js?v=pameran-1" defer></script>
+    <style>
+  @media (max-width: 767px) {
+    body.website-page .product-hero {
+      box-sizing: border-box;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      min-height: 0;
+      padding: 28px 18px 22px;
+      text-align: center;
+    }
+
+    .product-hero .product-hero-content {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .product-hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(27px, 7.5vw, 40px);
+      line-height: 1.2;
+      letter-spacing: -.5px;
+    }
+
+    .product-hero .product-hero-content p {
+      width: 100%;
+      max-width: 38ch;
+      margin: 0 auto;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .product-hero .product-hero-image {
+      width: min(100%, 240px);
+      height: 190px;
+      margin: 0 auto;
+    }
+
+    .product-hero .hero-decoration {
+      width: 150px;
+      height: 150px;
+    }
+
+    .product-hero .product-hero-leaf {
+      display: none;
+    }
+
+    body.website-page .product-catalog,
+    body.website-page .bundling-section {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 24px 18px 30px;
+    }
+
+    .product-catalog .product-section-heading,
+    .bundling-section .bundling-heading {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .product-section-heading h2,
+    .bundling-heading h2 {
+      font-size: 25px;
+      line-height: 1.25;
+    }
+
+    .product-catalog .catalog-search {
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+    .product-catalog .catalog-search input {
+      min-width: 0;
+      font-size: 16px;
+    }
+
+    .product-catalog .product-filter {
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .product-catalog .product-filter .filter-btn {
+      min-height: 42px;
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+
+    .product-catalog .product-grid,
+    .bundling-section .bundling-products {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 14px;
+    }
+
+    .product-grid .catalog-image,
+    .bundling-products .bundle-image {
+      height: clamp(150px, 48vw, 220px);
+    }
+
+    .product-grid .catalog-content,
+    .bundling-products .bundle-content {
+      padding: 16px;
+    }
+
+    .product-grid .catalog-footer,
+    .bundling-products .bundle-purchase,
+    .product-modal .modal-actions {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .catalog-footer .detail-btn,
+    .bundle-purchase .add-cart-btn {
+      min-height: 44px;
+    }
+
+    #productModal .modal-content {
+      box-sizing: border-box;
+      width: 100%;
+      max-height: 90vh;
+      max-height: 90dvh;
+      overflow-y: auto;
+    }
+
+    #cartDrawer {
+      box-sizing: border-box;
+      width: min(100%, 420px);
+      height: 100vh;
+      height: 100dvh;
+      padding: 16px 16px max(16px, env(safe-area-inset-bottom));
+    }
+
+    #cartDrawer .cart-items {
+      min-height: 0;
+      overflow-y: auto;
+    }
+  }
+</style>
+  </head>
+
+
+  <body class="website-page">
+  <!-- NAVBAR -->
+  <div data-site-header></div>
+
+
+    <!-- HERO PRODUK -->
+    <section class="product-hero" id="bagian-temukan-kesegaran-alami-daun-cincau-id">
+      <div class="product-hero-content">
+        <span class="product-eyebrow">PRODUK KAMI</span>
+
+
+        <h1>
+          Temukan Kesegaran<br />
+          Alami Daun Cincau ID
+        </h1>
+
+
+        <p>
+          Dari cincau alami hingga minuman siap nikmat. Pilih produk favoritmu
+          dan nikmati kebaikan daun cincau dalam setiap sajian.
+        </p>
+      </div>
+
+
+      <div class="product-hero-image">
+        <img src="../picture/Cincau420ml.png" alt="Produk Cincau Daun Cincau ID" />
+        <div class="hero-decoration"></div>
+      </div>
+
+
+      <div class="product-hero-leaf leaf-one">✦</div>
+      <div class="product-hero-leaf leaf-two">✦</div>
+    </section>
+
+
+    <!-- KATALOG PRODUK -->
+    <section class="product-catalog" id="katalog">
+      <div class="product-section-heading">
+        <div>
+          <span class="section-eyebrow">PILIHAN PRODUK</span>
+          <h2>Katalog Produk</h2>
+          <p class="minimum-order">Cincau Siap Minum dapat dipesan minimal <strong>50 pcs</strong> untuk kebutuhan skala besar.</p>
+          <p>
+            Kenali berbagai pilihan produk Daun Cincau ID untuk kebutuhan
+            sehari-hari maupun usaha.
+          </p>
+        </div>
+
+
+        <div class="catalog-search">
+          <span>⌕</span>
+          <input type="text" id="productSearch" placeholder="Cari produk..." />
+        </div>
+      </div>
+
+
+      <!-- FILTER KATEGORI -->
+      <div class="product-filter">
+        <button class="filter-btn active" data-filter="semua">
+          Semua Produk
+        </button>
+
+
+        <button class="filter-btn" data-filter="murni">Cincau Murni</button>
+
+
+        <button class="filter-btn" data-filter="minuman">Siap Minum</button>
+
+
+        <button class="filter-btn" data-filter="pelengkap">
+          Produk Pelengkap
+        </button>
+      </div>
+
+
+      <!-- PRODUK -->
+      <div class="product-grid" id="productGrid">
+        <!-- CINCAU MURNI -->
+        <article class="catalog-card" data-category="murni" id="produk-cincau-murni">
+          <div class="catalog-image">
+            <img src="../picture/Cincau420ml.png" alt="Cincau Murni" />
+            <span class="catalog-tag">Produk Alami</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">CINCAU MURNI</span>
+
+
+            <h3>Cincau Murni</h3>
+
+
+            <p>
+              Cincau hijau dengan tekstur lembut dan rasa alami yang
+              menyegarkan.
+            </p>
+
+
+            <div class="catalog-footer">
+              <span>Berbagai ukuran tersedia</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Cincau Murni"
+                data-description="Cincau hijau alami dengan tekstur lembut dan rasa khas yang menyegarkan. Tersedia dalam beberapa pilihan ukuran."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- CINCAU ORIGINAL -->
+        <article class="catalog-card" data-category="minuman" id="produk-cincau-original">
+          <div class="catalog-image">
+            <img src="../picture/cincauMinumOriginal.png" alt="Cincau Original" />
+            <span class="catalog-tag">Siap Minum</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">MINUMAN CINCAU</span>
+
+
+            <h3>Cincau Original</h3>
+
+
+            <p>
+              Perpaduan cincau dan minuman creamy dengan cita rasa original.
+            </p>
+
+
+            <div class="catalog-footer">
+              <span>Minuman siap dinikmati</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Cincau Original"
+                data-description="Minuman cincau siap minum dengan cita rasa original yang lembut dan menyegarkan."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- CINCAU COKELAT -->
+        <article class="catalog-card" data-category="minuman" id="produk-cincau-cokelat">
+          <div class="catalog-image">
+            <img src="../picture/cincauMinumCoklat.png" alt="Cincau Cokelat" />
+            <span class="catalog-tag">Siap Minum</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">MINUMAN CINCAU</span>
+
+
+            <h3>Cincau Cokelat</h3>
+
+
+            <p>Sensasi cincau dengan perpaduan rasa cokelat yang nikmat.</p>
+
+
+            <div class="catalog-footer">
+              <span>Minuman siap dinikmati</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Cincau Cokelat"
+                data-description="Minuman cincau dengan perpaduan rasa cokelat yang nikmat untuk menemani aktivitasmu."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- CINCAU FRAMBOZEN -->
+        <article class="catalog-card" data-category="minuman" id="produk-cincau-frambozen">
+          <div class="catalog-image">
+            <img
+              src="../picture/cincauMinumFrambozen.png"
+              alt="Cincau Frambozen"
+            />
+            <span class="catalog-tag">Siap Minum</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">MINUMAN CINCAU</span>
+
+
+            <h3>Cincau Frambozen</h3>
+
+
+            <p>
+              Minuman cincau dengan sentuhan rasa frambozen yang menyegarkan.
+            </p>
+
+
+            <div class="catalog-footer">
+              <span>Minuman siap dinikmati</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Cincau Frambozen"
+                data-description="Minuman cincau dengan perpaduan rasa frambozen yang memberikan sensasi segar."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- KRIMER -->
+        <article class="catalog-card" data-category="pelengkap" id="produk-krimer">
+          <div class="catalog-image">
+            <img src="../picture/Krimer2.png" alt="Krimer" />
+            <span class="catalog-tag">Pelengkap</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">PRODUK PELENGKAP</span>
+
+
+            <h3>Krimer</h3>
+
+
+            <p>
+              Pelengkap sajian untuk memberikan sensasi creamy pada minuman
+              cincau.
+            </p>
+
+
+            <div class="catalog-footer">
+              <span>Pelengkap sajian</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Krimer"
+                data-description="Krimer sebagai pelengkap sajian cincau dan minuman favoritmu."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- GULA JAWA -->
+        <article class="catalog-card" data-category="pelengkap" id="produk-gula-jawa-cair">
+          <div class="catalog-image">
+            <img src="../picture/GulaJawa2.png" alt="Gula Jawa Cair" />
+            <span class="catalog-tag">Pelengkap</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">PRODUK PELENGKAP</span>
+
+
+            <h3>Gula Jawa Cair</h3>
+
+
+            <p>Tambahan pemanis dengan cita rasa khas gula jawa.</p>
+
+
+            <div class="catalog-footer">
+              <span>Pelengkap sajian</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Gula Jawa Cair"
+                data-description="Gula jawa cair sebagai pelengkap sajian cincau dengan cita rasa manis khas gula jawa."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- KUAH ORIGINAL -->
+        <article class="catalog-card" data-category="pelengkap" id="produk-kuah-original">
+          <div class="catalog-image">
+            <img src="../picture/KuahOriginal2.png" alt="Kuah Original" />
+            <span class="catalog-tag">Pelengkap</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">PRODUK PELENGKAP</span>
+
+
+            <h3>Kuah Original</h3>
+
+
+            <p>Pilihan kuah untuk melengkapi sajian cincau favoritmu.</p>
+
+
+            <div class="catalog-footer">
+              <span>Pelengkap sajian</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Kuah Original"
+                data-description="Kuah original untuk melengkapi sajian cincau."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- KUAH COKELAT -->
+        <article class="catalog-card" data-category="pelengkap" id="produk-kuah-cokelat">
+          <div class="catalog-image">
+            <img src="../picture/KuahCoklat2.png" alt="Kuah Cokelat" />
+            <span class="catalog-tag">Pelengkap</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">PRODUK PELENGKAP</span>
+
+
+            <h3>Kuah Cokelat</h3>
+
+
+            <p>Kuah bercita rasa cokelat sebagai pelengkap sajian cincau.</p>
+
+
+            <div class="catalog-footer">
+              <span>Pelengkap sajian</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Kuah Cokelat"
+                data-description="Kuah cokelat sebagai variasi pelengkap sajian cincau."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- KUAH FRAMBOZEN -->
+        <article class="catalog-card" data-category="pelengkap" id="produk-kuah-frambozen">
+          <div class="catalog-image">
+            <img src="../picture/KuahFrambozen2.png" alt="Kuah Frambozen" />
+            <span class="catalog-tag">Pelengkap</span>
+          </div>
+
+
+          <div class="catalog-content">
+            <span class="catalog-category">PRODUK PELENGKAP</span>
+
+
+            <h3>Kuah Frambozen</h3>
+
+
+            <p>
+              Kuah dengan sentuhan rasa frambozen untuk variasi sajian cincau.
+            </p>
+
+
+            <div class="catalog-footer">
+              <span>Pelengkap sajian</span>
+
+
+              <button
+                class="detail-btn"
+                data-name="Kuah Frambozen"
+                data-description="Kuah frambozen sebagai pilihan pelengkap sajian cincau."
+              >
+                Lihat Detail →
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+
+      <p class="no-product" id="noProduct">Produk tidak ditemukan.</p>
+    </section>
+
+
+    <!-- PAKET BUNDLING -->
+    <section class="bundling-section" id="bundling">
+      <div class="bundling-heading">
+        <div>
+          <span class="section-eyebrow">PAKET PILIHAN</span>
+          <h2>Paket Pemesanan</h2>
+          <p>
+            Pilihan paket praktis dengan kombinasi produk Daun Cincau ID untuk
+            menemani setiap momen.
+          </p>
+        </div>
+
+
+        <div class="bundling-leaf">✦</div>
+      </div>
+
+
+      <div class="bundling-products">
+        <!-- PAKET 1: FAMILY COMBO -->
+        <article class="bundle-card" id="produk-family-combo">
+          <div class="bundle-image bundle-image--three">
+            <span class="bundle-badge">★ BEST SELLER</span>
+
+
+            <img src="../picture/Cincau1L.png" alt="Cincau Murni 1 Liter" />
+
+
+            <img src="../picture/Krimer2.png" alt="Krimer" />
+
+
+            <img src="../picture/GulaJawa2.png" alt="Gula Jawa Cair" />
+          </div>
+
+
+          <div class="bundle-content">
+            <span class="bundle-category">PAKET BUNDLING</span>
+
+
+            <h3>Family Combo</h3>
+
+
+            <p>
+              Kombinasi cincau dan pelengkap favorit untuk dinikmati bersama
+              keluarga.
+            </p>
+
+
+            <div class="bundle-includes">
+              <strong>Isi Paket:</strong>
+
+
+              <ul>
+                <li>1 Cincau Murni 1 Liter</li>
+                <li>1 Krimer</li>
+                <li>1 Gula Jawa Cair</li>
+              </ul>
+            </div>
+
+
+            <div class="bundle-purchase">
+              <div>
+                <span>Harga Paket</span>
+                <h4>Rp55.000</h4>
+              </div>
+
+
+              <button
+                class="add-cart-btn"
+                data-id="family-combo"
+                data-name="Family Combo"
+                data-price="55000"
+              >
+                🛒 Tambah
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PAKET 2: PAKET ORIGINAL -->
+        <article class="bundle-card" id="produk-paket-original">
+          <div class="bundle-image bundle-image--two">
+            <span class="bundle-badge family-badge"> PAKET FAVORIT </span>
+
+
+            <img src="../picture/Cincau1L.png" alt="Cincau Murni 1 Liter" />
+
+
+            <img src="../picture/KuahOriginal2.png" alt="Kuah Original" />
+          </div>
+
+
+          <div class="bundle-content">
+            <span class="bundle-category">PAKET BUNDLING</span>
+
+
+            <h3>Paket Original</h3>
+
+
+            <p>
+              Perpaduan cincau murni dengan kuah original untuk sajian segar dan
+              praktis.
+            </p>
+
+
+            <div class="bundle-includes">
+              <strong>Isi Paket:</strong>
+
+
+              <ul>
+                <li>1 Cincau Murni 1 Liter</li>
+                <li>1 Kuah Original 350 ml</li>
+              </ul>
+            </div>
+
+
+            <div class="bundle-purchase">
+              <div>
+                <span>Harga Paket</span>
+                <h4>Rp38.000</h4>
+              </div>
+
+
+              <button
+                class="add-cart-btn"
+                data-id="paket-original"
+                data-name="Paket Original"
+                data-price="38000"
+              >
+                🛒 Tambah
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PAKET 3: PAKET BERLIMA -->
+        <article class="bundle-card" id="produk-paket-berlima">
+          <div class="bundle-image bundle-image--three">
+            <span class="bundle-badge"> PAKET BERLIMA </span>
+
+
+            <img
+              src="../picture/cincauMinumOriginal.png"
+              alt="Cincau Siap Minum Original"
+            />
+
+
+            <img
+              src="../picture/cincauMinumCoklat.png"
+              alt="Cincau Siap Minum Cokelat"
+            />
+
+
+            <img
+              src="../picture/cincauMinumFrambozen.png"
+              alt="Cincau Siap Minum Frambozen"
+            />
+          </div>
+
+
+          <div class="bundle-content">
+            <span class="bundle-category">PAKET BUNDLING</span>
+
+
+            <h3>Paket Berlima</h3>
+
+
+            <p>
+              Lima minuman cincau siap minum dengan pilihan varian rasa sesuai
+              selera.
+            </p>
+
+
+            <div class="bundle-includes">
+              <strong>Isi Paket:</strong>
+
+
+              <ul>
+                <li>5 Cincau Siap Minum</li>
+                <li>Pilihan rasa: Original, Cokelat, atau Frambozen</li>
+              </ul>
+            </div>
+
+
+            <div class="bundle-purchase">
+              <div>
+                <span>Harga Paket</span>
+                <h4>Rp45.000</h4>
+              </div>
+
+
+              <button
+                class="add-cart-btn"
+                data-id="paket-berlima"
+                data-name="Paket Berlima"
+                data-price="45000"
+              >
+                🛒 Tambah
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- MODAL DETAIL PRODUK -->
+    <div class="product-modal" id="productModal" aria-hidden="true">
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalProductName"
+      >
+        <!-- Tombol silang -->
+        <button
+          class="modal-close"
+          id="closeModal"
+          type="button"
+          aria-label="Tutup"
+        >
+          &times;
+        </button>
+
+
+        <!-- Gambar produk -->
+        <div class="modal-product-image">
+          <img
+            id="modalProductImage"
+            src="../picture/Cincau420ml.png"
+            alt="Produk Daun Cincau ID"
+          />
+          <span class="modal-image-decoration"></span>
+        </div>
+
+
+        <!-- Informasi produk -->
+        <div class="modal-product-info">
+          <span class="modal-brand">DAUN CINCAU ID</span>
+
+
+          <h2 id="modalProductName">Nama Produk</h2>
+
+
+          <span class="modal-product-badge" id="modalProductBadge">
+            Produk Daun Cincau
+          </span>
+
+
+          <p class="modal-description" id="modalProductDescription"></p>
+
+
+          <!-- Komposisi dan keunggulan -->
+          <div class="modal-detail-box">
+            <div class="modal-detail-row">
+              <span class="modal-detail-icon">✿</span>
+
+
+              <div>
+                <h3>Komposisi</h3>
+                <p id="modalProductComposition"></p>
+              </div>
+            </div>
+
+
+            <div class="modal-detail-row">
+              <span class="modal-detail-icon">☆</span>
+
+
+              <div>
+                <h3>Keunggulan</h3>
+                <ul id="modalProductAdvantages"></ul>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Tombol -->
+          <div class="modal-actions">
+            <button class="modal-close-secondary" id="modalOk" type="button">
+              Tutup
+            </button>
+
+
+            <a
+              class="modal-order-button"
+              id="modalOrderButton"
+              href="https://wa.me/6289516817752"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>☏</span>
+              Pesan Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- KERANJANG BELANJA -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <aside class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <div>
+          <span class="section-eyebrow">DAUN CINCAU ID</span>
+          <h2>Keranjang Belanja</h2>
+        </div>
+
+
+        <button id="closeCart" class="close-cart">×</button>
+      </div>
+
+
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+          <span>🛒</span>
+          <h3>Keranjang masih kosong</h3>
+          <p>Yuk, pilih paket favoritmu!</p>
+        </div>
+      </div>
+
+
+      <div class="cart-summary">
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">Rp0</strong>
+        </div>
+
+
+        <p class="cart-note">
+  <strong>Gratis ongkir untuk alamat dalam radius 2 km dari toko.</strong>
+  Konfirmasi alamat pengiriman ke
+  <a href="https://wa.me/6289516817752" target="_blank" rel="noopener noreferrer">
+    admin via WhatsApp
+  </a>.
+</p>
+
+
+        <button class="checkout-btn" id="checkoutBtn" disabled>
+          Lanjutkan Checkout →
+        </button>
+      </div>
+    </aside>
+
+
+    <!-- FOOTER -->
+    <div data-site-footer></div>
+
+
+    <div class="cart-notification" role="status" aria-live="polite"></div>
+    <script src="./produk.js?v=batas-order-8" defer></script>
+  </body>
+</html>
+
+
+

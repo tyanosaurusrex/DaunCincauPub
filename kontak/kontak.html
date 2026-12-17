@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontak | Daun Cincau ID</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="kontak.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    />
+    <script src="kontak.js" defer></script>
+    <link rel="stylesheet" href="../layout.css" />
+    <script src="../layout.js?v=pameran-1" defer></script>
+  </head>
+
+
+  <body class="website-page">
+    <!-- =====================================
+       HEADER
+  ====================================== -->
+
+
+    <!-- HEADER SAMA DENGAN HALAMAN LAIN -->
+    <div data-site-header></div>
+
+
+    <!-- HALAMAN KONTAK -->
+    <main class="contact-page">
+      <!-- JUDUL HALAMAN -->
+      <section class="contact-hero" id="bagian-senang-mendengar-dari-kamu">
+        <span class="contact-label">HUBUNGI KAMI</span>
+
+
+        <h1>Senang Mendengar dari Kamu!</h1>
+        <p>
+          Punya pertanyaan, ingin bekerja sama, atau ingin mengetahui lebih
+          lanjut tentang Daun Cincau ID? Yuk, hubungi kami melalui informasi di
+          bawah ini.
+        </p>
+      </section>
+      <!-- INFORMASI KONTAK DAN FORM -->
+      <section class="contact-content" id="bagian-temukan-kami">
+        <!-- INFORMASI KONTAK -->
+        <div class="contact-info">
+          <span class="contact-label">INFORMASI KAMI</span>
+
+
+          <h2>Temukan Kami</h2>
+
+
+          <p class="contact-description">
+            Kami siap menyambut pertanyaan dan pesan dari kamu. Jangan ragu
+            untuk menghubungi Daun Cincau ID.
+          </p>
+
+
+          <!-- ALAMAT -->
+          <div class="contact-item" id="lokasi">
+            <div class="contact-icon">📍</div>
+
+
+            <div>
+              <h3>Alamat Usaha</h3>
+
+
+              <p>
+                Jalan Babarsari No. 18,<br />
+                Caturtunggal, Depok,<br />
+                Sleman, Yogyakarta.
+              </p>
+              <p>Senin–Minggu, 07.30–21.00 WIB</p>
+
+
+              <a
+                href="https://maps.app.goo.gl/uZxXxoSDUTNUveCF9"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                Lihat Lokasi di Google Maps →
+              </a>
+            </div>
+          </div>
+
+
+          <!-- WHATSAPP -->
+          <div class="contact-item" id="whatsapp">
+            <div class="contact-icon">💬</div>
+
+
+            <div>
+              <h3>WhatsApp</h3>
+
+
+              <p>0895-1681-7752</p>
+
+
+              <a
+                href="https://wa.me/6289516817752"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                Hubungi Kami →
+              </a>
+            </div>
+          </div>
+
+
+          <!-- INSTAGRAM -->
+          <div class="contact-item" id="instagram">
+
+
+
+            <div>
+              <h3>Instagram</h3>
+
+
+              <p>@dauncincauid</p>
+
+
+              <a
+                href="https://www.instagram.com/dauncincauid/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                Kunjungi Instagram →
+              </a>
+            </div>
+          </div>
+
+
+        </div>
+
+        <!-- FORM PESAN -->
+        <div class="contact-form-card">
+          <span class="contact-label">KIRIM PESAN</span>
+          <h2>Ada yang Bisa Kami Bantu?</h2>
+          <p class="contact-description">Isi formulir di bawah untuk menghubungi kami melalui WhatsApp.</p>
+          <form id="contactForm" class="kontak-form">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap *</label>
+              <input id="nama" name="nama" autocomplete="name" placeholder="Masukkan nama kamu" required />
+            </div>
+            <div class="form-group">
+              <label for="kontak">Nomor atau Email *</label>
+              <input id="kontak" name="kontak" placeholder="Masukkan nomor atau email kamu" required />
+            </div>
+            <div class="form-group">
+              <label for="subjek">Topik Pesan *</label>
+              <select id="subjek" name="subjek" required>
+                <option value="">Pilih topik pesan</option>
+                <option value="Pertanyaan Produk">Pertanyaan Produk</option>
+                <option value="Pemesanan Produk">Pemesanan Produk</option>
+                <option value="Kerja Sama">Kerja Sama</option>
+                <option value="Informasi Usaha">Informasi Usaha</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+
+
+            <!-- PESAN -->
+            <div class="form-group">
+              <label for="pesan">Pesan *</label>
+
+
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="6"
+                placeholder="Tuliskan pesan kamu di sini..."
+                required
+              ></textarea>
+            </div>
+
+
+            <!-- TOMBOL KIRIM -->
+            <button type="submit" class="send-button">Kirim Pesan →</button>
+            <p class="form-note">Setelah menekan tombol, kamu akan diarahkan ke WhatsApp untuk mengirimkan pesan.</p>
+          </form>
+        </div>
+      </section>
+      <!-- PENUTUP -->
+      <section class="contact-closing" id="bagian-good-leaf-good-life">
+        <span>DAUN CINCAU ID</span>
+
+
+        <h2>Good Leaf, Good Life.</h2>
+
+
+        <p>Terima kasih telah menjadi bagian dari perjalanan Daun Cincau ID.</p>
+      </section>
+    </main>
+
+
+    <!-- FOOTER SAMA DENGAN HALAMAN LAIN -->
+    <div data-site-footer></div>
+  </body>
+</html>

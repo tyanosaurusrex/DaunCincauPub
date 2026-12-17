@@ -1,0 +1,115 @@
+.contact-page {
+  color: #253e2d;
+  padding: clamp(2rem, 6vw, 5rem) 1rem;
+}
+
+.contact-hero,
+.contact-closing {
+  max-width: 680px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.contact-label {
+  display: inline-block;
+  margin-bottom: .65rem;
+  color: #346144;
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .09em;
+}
+
+.contact-page h1,
+.contact-page h2,
+.contact-page h3 {
+  margin: 0 0 .5rem;
+  line-height: 1.3;
+}
+
+.contact-page h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+.contact-page h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); }
+.contact-page h3 { font-size: 1rem; }
+.contact-page p { color: #526559; line-height: 1.7; margin: 0 0 .6rem; }
+
+.contact-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  max-width: 1100px;
+  margin: 2rem auto 0;
+}
+
+.contact-info,
+.contact-form-card {
+  border: 1px solid #dce8dd;
+  border-radius: 1rem;
+  padding: clamp(1.1rem, 3vw, 2rem);
+}
+
+.contact-item {
+  display: flex;
+  align-items: start;
+  gap: .8rem;
+  padding: .9rem 0;
+  border-top: 1px solid #e4ece5;
+}
+
+.contact-icon {
+  flex: 0 0 2rem;
+  display: grid;
+  place-items: center;
+  height: 2rem;
+  background: #eaf2e8;
+  border-radius: .5rem;
+}
+
+.contact-page a { color: #295e3b; }
+.contact-page a:hover { text-decoration: underline; }
+
+
+.kontak-form {
+  margin-top: 1.15rem;
+  display: grid;
+  gap: .9rem;
+}
+
+.kontak-form label {
+  display: block;
+  font-size: .9rem;
+  font-weight: 600;
+  margin-bottom: .3rem;
+}
+
+.kontak-form :is(input, select, textarea) {
+  width: 100%;
+  min-height: 44px;
+  padding: .6rem .75rem;
+  border: 1px solid #bbcdbd;
+  border-radius: .55rem;
+  background: #fff;
+  color: #253e2d;
+  font: inherit;
+}
+
+.kontak-form textarea { resize: vertical; }
+
+.kontak-form .send-button {
+  display: inline-block;
+  width: fit-content;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: .55rem;
+  background: #315e40;
+  color: #fff;
+  font: 600 .9rem Poppins, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.kontak-form .form-note { margin: 0; font-size: .85rem; }
+.contact-closing { margin-top: 2.5rem; }
+
+@media (max-width: 760px) {
+  .contact-content { grid-template-columns: 1fr; }
+}

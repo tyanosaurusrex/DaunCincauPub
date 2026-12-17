@@ -1,0 +1,95 @@
+.pameran {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 72px) clamp(18px, 4vw, 48px);
+  color: #253e2d;
+}
+
+.pameran-hero,
+.pameran-order,
+.pameran-menu {
+  display: grid;
+  gap: 20px;
+}
+
+.pameran-hero {
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  padding: clamp(20px, 4vw, 42px);
+  background: #eaf2e8;
+  border-radius: 20px;
+}
+
+.pameran h1,
+.pameran h2,
+.pameran h3 { margin: 0 0 10px; }
+.pameran h1 { font-size: clamp(30px, 5vw, 56px); line-height: 1.15; }
+.pameran h2 { font-size: 21px; }
+.pameran p { margin: 0 0 12px; }
+.pameran-label { color: #426b4d; font-weight: 600; }
+.pameran-jadwal { margin: 0; padding: 18px; background: #fff; border-radius: 12px; }
+.pameran-jadwal dt { font-weight: 600; }
+.pameran-jadwal dd { margin: 0 0 10px; }
+.pameran-jadwal dd:last-child { margin-bottom: 0; }
+.pameran .pameran-note { margin: 16px 0 24px; color: #526559; font-size: .87rem; }
+.pameran-order { grid-template-columns: minmax(0, 2fr) minmax(235px, 1fr); align-items: start; }
+.pameran-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pameran-card,
+.pameran-summary { border: 1px solid #dce8dd; border-radius: 15px; overflow: hidden; }
+.pameran-card-content,
+.pameran-summary { padding: 18px; }
+.pameran-photo { display: block; width: 100%; height: 175px; object-fit: contain; background: #f5f8f4; }
+.pameran-card-new { background: #f7faf6; display: flex; align-items: center; }
+.pameran-muted { color: #526559; font-size: .8rem; }
+.pameran-varian { display: grid; grid-template-columns: 1fr 70px; gap: 8px; align-items: center; }
+.pameran input,
+.pameran textarea { width: 100%; padding: 8px; border: 1px solid #aebfb0; border-radius: 7px; }
+.pameran textarea { resize: vertical; }
+.pameran-summary label { display: block; margin: 12px 0 4px; }
+.pameran-summary output { font-weight: 700; }
+.pameran-summary button { width: 100%; margin-top: 14px; padding: 10px; border-radius: 8px; background: #315e40; color: #fff; }
+#pameranError { color: #9f2424; margin: 8px 0 0; }
+
+@media (max-width: 850px) {
+  .pameran-hero,
+  .pameran-order { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .pameran-menu { grid-template-columns: 1fr; }
+}
+
+.pameran-summary button:disabled {
+  opacity: .72;
+  cursor: default;
+}
+
+.pameran-summary #pameranSuccess {
+  margin: 12px 0;
+}
+
+.pameran-konfirmasi:not([hidden]) {
+  display: block;
+  padding: 10px;
+  border: 1px solid #315e40;
+  border-radius: 8px;
+  color: #315e40;
+  text-align: center;
+  font-weight: 600;
+}
+
+.pameran-card.pameran-card-new {
+  background: #f4f8f0;
+  border-color: #c3d3ba;
+  overflow: hidden;
+}
+
+.pameran-card.pameran-card-new .pameran-photo {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: clamp(180px, 24vw, 240px);
+  padding: 16px;
+  background: #b8cdaa;
+  object-fit: contain;
+}

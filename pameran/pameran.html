@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pre-order Pameran | Daun Cincau ID</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../layout.css">
+  <link rel="stylesheet" href="../checkout/checkout.css">
+  <link rel="stylesheet" href="pameran.css">
+
+  <style>
+    #pameranFormView[hidden],
+    #pameranError[hidden] {
+      display: none !important;
+    }
+
+    #pameranPayment {
+      max-width: 620px;
+      margin: 24px auto;
+      scroll-margin-top: 100px;
+    }
+
+    #pameranPaymentItems {
+      padding-left: 1.25rem;
+      margin: 16px 0;
+    }
+
+    #pameranQrisImage {
+      display: block;
+      width: min(100%, 300px);
+      height: auto;
+      margin: 16px auto;
+    }
+  </style>
+
+  <script src="../layout.js?v=pameran-1" defer></script>
+  <script src="pameran.js?v=pengingat-bayar-1" defer></script>
+  
+  <style>
+  .pameran-card.pameran-card-puding {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    background: #fff;
+    border-color: #dce8de;
+  }
+
+  .pameran-card-puding > .pameran-photo {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: 220px;
+    padding: 12px;
+    background: transparent;
+    object-fit: contain;
+  }
+
+  .pameran-card-puding > .pameran-card-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .pameran-card-puding .pameran-varian {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .pameran-card-puding .pameran-varian input {
+    box-sizing: border-box;
+    width: 5rem;
+    max-width: 100%;
+    min-width: 0;
+  }
+</style>
+</head>
+
+<body class="website-page">
+  <div data-site-header></div>
+
+  <main class="pameran">
+    <div id="pameranFormView">
+      <section class="pameran-hero" aria-labelledby="judul-pameran">
+        <div>
+          <p class="pameran-label">Menu Khusus Pameran</p>
+          <h1 id="judul-pameran">Pre-order Pameran</h1>
+          <p>Nikmati Cincau Siap Minum dan cobain Puding Cincau.</p>
+        </div>
+
+        <dl class="pameran-jadwal">
+          <dt>Periode pre-order</dt>
+          <dd>26–29 November 2026, tutup pukul 20.00 WIB</dd>
+
+          <dt>Pengambilan</dt>
+          <dd>30 November 2026, pukul 10.00–16.00 WIB</dd>
+
+          <dt>Lokasi</dt>
+          <dd>Booth Daun Cincau ID, Lobby 3 FBE UAJY</dd>
+        </dl>
+      </section>
+
+      <form class="pameran-order" id="pameranOrder">
+        <section aria-labelledby="menu-pameran">
+          <h2 id="menu-pameran">Pilih menu</h2>
+
+         <div class="pameran-menu">
+  <article class="pameran-card pameran-card-puding">
+    <img
+      class="pameran-photo"
+      src="../picture/cincauMinumOriginal.png"
+      alt="Cincau Siap Minum Original"
+    >
+    <div class="pameran-card-content">
+      <h3>Cincau Siap Minum Original</h3>
+      <p><strong>Rp10.000</strong> per cup</p>
+      <div class="pameran-varian">
+        <label for="pameranOriginal">Jumlah cup</label>
+        <input id="pameranOriginal" name="original" type="number"
+               min="0" max="999" step="1" value="0" required>
+      </div>
+    </div>
+  </article>
+
+  <article class="pameran-card">
+    <img
+      class="pameran-photo"
+      src="../picture/cincauMinumFrambozen.png"
+      alt="Cincau Siap Minum Frambozen"
+    >
+    <div class="pameran-card-content">
+      <h3>Cincau Siap Minum Frambozen</h3>
+      <p><strong>Rp10.000</strong> per cup</p>
+      <div class="pameran-varian">
+        <label for="pameranFrambozen">Jumlah cup</label>
+        <input id="pameranFrambozen" name="frambozen" type="number"
+               min="0" max="999" step="1" value="0" required>
+      </div>
+    </div>
+  </article>
+
+  <article class="pameran-card">
+    <img
+      class="pameran-photo"
+      src="../picture/cincauMinumCoklat.png"
+      alt="Cincau Siap Minum Cokelat"
+    >
+    <div class="pameran-card-content">
+      <h3>Cincau Siap Minum Cokelat</h3>
+      <p><strong>Rp13.000</strong> per cup</p>
+      <div class="pameran-varian">
+        <label for="pameranCokelat">Jumlah cup</label>
+        <input id="pameranCokelat" name="cokelat" type="number"
+               min="0" max="999" step="1" value="0" required>
+      </div>
+    </div>
+  </article>
+
+  <article class="pameran-card">
+    <img
+      class="pameran-photo"
+      src="../picture/puding.png"
+      alt="Puding Cincau dengan vla vanila dan Oreo crumble"
+    >
+    <div class="pameran-card-content">
+      <p class="pameran-label">Inovasi Baru</p>
+      <h3>Puding Cincau</h3>
+      <p>Puding cincau dengan vla vanila dan Oreo crumble.</p>
+      <p><strong>Rp8.000</strong> per porsi</p>
+      <p id="pudingSoldOut" role="status" hidden style="color:#a83228;font-weight:700;">
+  Stok habis
+</p>
+
+<p id="pudingSoldOut" role="status" hidden
+   style="margin:8px 0;color:#9b322b;font-weight:700;">
+  Stok habis
+</p>
+
+<div class="pameran-varian">
+  <label for="pameranPuding">Jumlah porsi</label>
+  <input id="pameranPuding" name="puding" type="number"
+         min="0" max="30" step="1" value="0" required>
+</div>
+    </div>
+  </article>
+</div>
+        </section>
+
+        <section class="pameran-summary" aria-labelledby="ringkasan-pameran">
+          <h2 id="ringkasan-pameran">Ringkasan Pre-order</h2>
+          <p><output id="pameranTotal" aria-live="polite">0 item · Rp0</output></p>
+
+          <label for="pameranNama">Nama pemesan</label>
+          <input id="pameranNama" name="nama" type="text"
+                 autocomplete="name" maxlength="100" required>
+
+          <label for="pameranWhatsApp">Nomor WhatsApp pemesan</label>
+          <input id="pameranWhatsApp" name="whatsapp" type="tel"
+                 autocomplete="tel" maxlength="22" required>
+
+          <label for="pameranCatatan">Catatan (opsional)</label>
+          <textarea id="pameranCatatan" name="catatan" maxlength="300" rows="3"></textarea>
+
+          <p id="pameranError" role="alert" hidden></p>
+
+          <button type="submit">Buat Pre-order &amp; Lanjut Bayar</button>
+        </section>
+      </form>
+    </div>
+
+    <section id="pameranPayment" class="checkout-card" hidden>
+      <div id="pembayaran"></div>
+      <h1 id="pameranPaymentTitle" tabindex="-1">Pembayaran Pre-order</h1>
+      <p>Pre-order sudah tersimpan. Scan QRIS dan bayar sesuai nominal di bawah.</p>
+
+      <div class="order-number-box">
+        <span>Nomor Pre-order</span>
+        <strong id="pameranPaymentCode"></strong>
+      </div>
+
+      <ul id="pameranPaymentItems"></ul>
+
+      <div class="summary-total-row grand-total">
+        <span>Total Pembayaran</span>
+        <strong id="pameranPaymentTotal"></strong>
+      </div>
+
+      <div class="qris-frame">
+        <img
+          id="pameranQrisImage"
+          src="../picture/qris-dauncincau-baru.jpeg"
+          alt="QRIS Daun Cincau ID"
+        >
+      </div>
+
+      <p>Setelah bayar, kirim bukti pembayaran ke admin untuk diverifikasi.</p>
+
+      <a
+        id="pameranConfirmPayment"
+        class="primary-checkout-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Konfirmasi Pembayaran via WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>
